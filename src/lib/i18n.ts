@@ -1,9 +1,9 @@
 import { notFound } from "next/navigation"
 import { IntlErrorCode } from "next-intl"
-import { LocalePrefix } from "next-intl/routing"
+import { LocalePrefixMode } from "next-intl/routing"
 import { getRequestConfig } from "next-intl/server"
 
-const localePrefix: LocalePrefix = "as-needed"
+const localePrefix: LocalePrefixMode = "as-needed"
 
 export const AppConfig = {
   name: "Detox",
